@@ -12,7 +12,7 @@ Use this repo to get comfortable with the everyday flow:
 4. Open a pull request
 5. Merge it
 
-## Recieving feedback
+## Receiving feedback
 
 Once a PR is open, anyone with access can leave comments on specific lines or
 on the PR as a whole. Address the feedback by pushing more commits to the same
